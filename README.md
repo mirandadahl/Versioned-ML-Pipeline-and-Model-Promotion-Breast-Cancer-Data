@@ -1,47 +1,34 @@
-# Lab 4: Model Training and Serving with Airflow + FastAPI
+# Versioned ML Pipeline and Model Promotion (Breast Cancer Data)
 
-In this lab you will build an **end-to-end ML pipeline** using Apache Airflow and serve the trained model with FastAPI.  
+This repo builds an **end-to-end ML pipeline** using Apache Airflow, trains a model on the **breast cancer** dataset, promotes versioned artifacts to **S3**, and serves predictions with **FastAPI**.
 
-The pipeline includes:  
-1. **Generate Data** – downloads the Iris dataset and saves it as a CSV.  
-2. **Train Model** – trains a Logistic Regression classifier.  
-3. **Pipeline** – runs both steps end-to-end.  
-4. **Serve Model** – starts a FastAPI app for inference.  
 
----
-
-## 📂 Project Structure
+## Project Structure
 
 ```
 lab4_model_training/
-├── dags/                        # Airflow DAGs
-│   ├── ml_pipeline_dag.py       # full pipeline: generate + train
-│   ├── generate_data_dag.py     # generate dataset only
-│   └── train_model_dag.py       # train model only
+├── dags/
+│   └── ml_training_pipeline_v2.py      # Train + Evaluate + Promote model
 ├── src/
-│   ├── ml_pipeline/             # training pipeline
-│   │   ├── data.py
-│   │   └── model.py
-│   └── app/                     # serving app
-│       └── api.py
+│   ├── ml_pipeline/
+│   │   ├── data.py                     # data generation / loading
+│   │   └── model.py                    # Breast cancer model path + max_iter
+│   └── app/
+│       └── api.py                      # /model/info + breast cancer features
 ├── scripts/
-│   ├── generate_data.py         # CLI wrapper
-│   ├── train_model.py           # CLI wrapper
-│   └── serve_api.py             # runs FastAPI app
-├── data/                        # dataset outputs
-│   └── iris.csv
-├── models/                      # trained models
-│   └── iris_model.pkl
-├── airflow_home/                # Airflow metadata (created after setup)
-├── requirements.txt             # Python dependencies
-└── setup_airflow.sh             # one-time setup script
+│   ├── generate_data.py                # Generate dataset
+│   ├── train_model.py                  # Train model
+│   └── serve_api.py                    # Breast cancer model path
+├── models/                             # Trained model artifacts (created at runtime)
+│   ├── breast_cancer_model.pkl
+│   ├── metrics.json
+│   └── metadata.json
+├── airflow_home/                       # Airflow metadata (creates after set up)
+├── setup_airflow.sh
+└── README.md
 ```
 
----
-
-## 🛠 Environment Setup
-
-We use **one virtual environment** for all labs.
+## Environment Setup
 
 1. Create and activate:
 
@@ -56,11 +43,10 @@ source ~/venvs/airflow-class/bin/activate
 pip install -r requirements.txt
 ```
 
-⚠️ The `requirements.txt` pins **Airflow 2.10.2**. If you are not on Python 3.10, update the constraints line to match (`constraints-3.9.txt` or `constraints-3.11.txt`).  
+The `requirements.txt` pins **Airflow 2.10.2**. If you are not on Python 3.10, update the constraints line to match (`constraints-3.9.txt` or `constraints-3.11.txt`).  
 
----
 
-## ⚙️ Airflow Setup (one time)
+## Airflow Setup
 
 Run the setup script:
 
@@ -71,113 +57,87 @@ Run the setup script:
 This will:  
 - Set `AIRFLOW_HOME` inside this project.  
 - Initialize the Airflow database.  
-- Create an admin user (`admin / admin`).  
+- Create an admin user (`admin / MySecurePassword123`).  
 - Symlink your `dags/` folder into Airflow’s DAGs directory.  
 
-Afterwards, open a new terminal (or `source ~/.bashrc` / `~/.zshrc`) so `$AIRFLOW_HOME` is available automatically.  
 
----
+## Running Airflow
 
-## 🚀 Running Airflow
+**Important:** Every terminal needs the environment variables set before running any `airflow` command. Without this there can be errors. 
 
-Use two terminals:
+#### Terminal 1 — Webserver
 
-**Terminal 1 – Scheduler**
-```
+```bash
+cd ~/environment/lab4_model_training
 source ~/venvs/airflow-class/bin/activate
+export AIRFLOW_HOME=/home/ec2-user/environment/lab4_model_training/airflow_home
+export AIRFLOW__CORE__DAGS_FOLDER=/home/ec2-user/environment/lab4_model_training/dags
+export AIRFLOW__CORE__LOAD_EXAMPLES=False
+airflow webserver --port 8080
+```
+
+#### Terminal 2 — Scheduler
+
+```bash
+cd ~/environment/lab4_model_training
+source ~/venvs/airflow-class/bin/activate
+export AIRFLOW_HOME=/home/ec2-user/environment/lab4_model_training/airflow_home
+export AIRFLOW__CORE__DAGS_FOLDER=/home/ec2-user/environment/lab4_model_training/dags
+export AIRFLOW__CORE__LOAD_EXAMPLES=False
 airflow scheduler
 ```
 
-**Terminal 2 – Webserver**
-```
-source ~/venvs/airflow-class/bin/activate
-airflow webserver --port 8080 --host 0.0.0.0
-```
-
-Then visit 👉 http://<ipaddress>:8080  
-Login: `admin / admin`
+Go to: http://<ipaddress>:8080  
+Login: `admin / MySecurePassword123`
 
 Replace `<ipaddress>` with your EC2 instance’s **public IPv4 address**.  
 
 ---
 
-## 📊 DAGs to Explore
+## DAGs to Explore
 
-You will see three DAGs:
+- **ml_training_pipeline_v2** — three-step pipeline:
+  1. **train_model** — loads breast cancer dataset, trains Logistic Regression, saves model
+  2. **evaluate_model** — computes accuracy, saves `metrics.json` and `metadata.json`
+  3. **promote_model** — if accuracy >= 0.94, uploads artifacts to S3; otherwise fails
 
-1. **`generate_data_only`**  
-   - Saves `data/iris.csv`.
+## S3 Model Storage
 
-2. **`train_model_only`**  
-   - Trains a Logistic Regression model from CSV.  
-   - Produces `models/iris_model.pkl`.
+When the model passes the quality threshold the promote step uploads to:
 
-3. **`ml_pipeline`**  
-   - End-to-end pipeline:  
-     `generate_data` → `train_model`.
+```
+s3://mlops-2026-spring/models/<model_version>/
+    breast_cancer_model.pkl
+    metrics.json
+    metadata.json
+```
 
----
-
-## 🧪 Testing Without Airflow
+## Testing Without Airflow
 
 You can also run scripts directly:
 
-```
+```bash
+cd ~/environment/lab4_model_training
+source ~/venvs/airflow-class/bin/activate
 python scripts/generate_data.py
 python scripts/train_model.py
+python scripts/serve_api.py
 ```
-
-This will produce `data/iris.csv` and `models/iris_model.pkl`.  
 
 ---
 
-## 🌐 Serving the Model with FastAPI
+## Serving the Model with FastAPI
 
 After training the model, you can serve it with FastAPI.
 
 1. Run the API:
 
-```
+#### Terminal 3 - API Server
+
+```bash
+cd ~/environment/lab4_model_training
+source ~/venvs/airflow-class/bin/activate
 python scripts/serve_api.py
 ```
 
 2. Open docs: http://<ipaddress>:8000/docs  
-
-3. Try a prediction in Swagger UI with four required features:
-
-```
-{
-  "sepal_length": 5.1,
-  "sepal_width": 3.5,
-  "petal_length": 1.4,
-  "petal_width": 0.2
-}
-```
-
-Response:
-
-```
-{"prediction": "setosa", "class_index": 0}
-```
-
----
-
-## 🌸 Example Inputs
-
-Values that commonly predict each class:
-
-- **Setosa**: `5.1, 3.5, 1.4, 0.2`  
-- **Versicolor**: `6.0, 2.9, 4.5, 1.5`  
-- **Virginica**: `6.9, 3.1, 5.4, 2.1`  
-
----
-
-## ✅ Summary
-
-By the end of this lab you will have:  
-- Built a training pipeline with Airflow.  
-- Produced a dataset and a trained model artifact.  
-- Served the trained model with FastAPI.  
-- Sent live inference requests to your model.  
-
-Next steps: containerize this API and deploy it to the cloud 🚀

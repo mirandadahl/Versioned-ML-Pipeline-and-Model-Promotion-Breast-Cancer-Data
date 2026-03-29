@@ -1,0 +1,792 @@
+[2026-03-24T02:21:53.096+0000] {processor.py:186} INFO - Started process (PID=26485) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:21:53.096+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:21:53.098+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:53.097+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:21:54.256+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:21:54.338+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.337+0000] {override.py:1930} INFO - Created Permission View: can edit on DAG:generate_data_only
+[2026-03-24T02:21:54.349+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.349+0000] {override.py:1930} INFO - Created Permission View: can read on DAG:generate_data_only
+[2026-03-24T02:21:54.358+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.358+0000] {override.py:1930} INFO - Created Permission View: can delete on DAG:generate_data_only
+[2026-03-24T02:21:54.372+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.372+0000] {override.py:1930} INFO - Created Permission View: can create on DAG Run:generate_data_only
+[2026-03-24T02:21:54.381+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.381+0000] {override.py:1930} INFO - Created Permission View: can read on DAG Run:generate_data_only
+[2026-03-24T02:21:54.389+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.389+0000] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:generate_data_only
+[2026-03-24T02:21:54.398+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.397+0000] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:generate_data_only
+[2026-03-24T02:21:54.398+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.398+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:21:54.409+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.408+0000] {dag.py:3262} INFO - Creating ORM DAG for generate_data_only
+[2026-03-24T02:21:54.409+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:21:54.409+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:21:54.427+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.338 seconds
+[2026-03-24T02:22:24.540+0000] {processor.py:186} INFO - Started process (PID=26573) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:22:24.540+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:22:24.542+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:22:24.542+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:22:25.713+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:22:25.726+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:22:25.725+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:22:25.735+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:22:25.735+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:22:25.752+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.219 seconds
+[2026-03-24T02:22:56.113+0000] {processor.py:186} INFO - Started process (PID=26696) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:22:56.114+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:22:56.116+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:22:56.115+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:22:57.333+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:22:57.345+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:22:57.345+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:22:57.356+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:22:57.356+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:22:57.373+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.267 seconds
+[2026-03-24T02:23:28.407+0000] {processor.py:186} INFO - Started process (PID=26792) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:23:28.409+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:23:28.412+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:23:28.411+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:23:29.585+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:23:29.599+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:23:29.597+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:23:29.608+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:23:29.608+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:23:29.625+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.224 seconds
+[2026-03-24T02:23:59.829+0000] {processor.py:186} INFO - Started process (PID=26867) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:23:59.830+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:23:59.831+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:23:59.831+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:24:00.997+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:24:01.011+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:24:01.010+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:24:01.020+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:24:01.020+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:24:01.037+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.214 seconds
+[2026-03-24T02:24:32.124+0000] {processor.py:186} INFO - Started process (PID=26953) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:24:32.126+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:24:32.127+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:24:32.127+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:24:33.313+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:24:33.326+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:24:33.325+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:24:33.335+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:24:33.335+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:24:33.352+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.234 seconds
+[2026-03-24T02:25:03.760+0000] {processor.py:186} INFO - Started process (PID=27094) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:25:03.761+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:25:03.763+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:25:03.763+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:25:04.925+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:25:04.937+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:25:04.937+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:25:04.947+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:25:04.947+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:25:04.967+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.213 seconds
+[2026-03-24T02:25:35.379+0000] {processor.py:186} INFO - Started process (PID=27170) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:25:35.379+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:25:35.381+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:25:35.381+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:25:36.596+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:25:36.609+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:25:36.609+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:25:36.618+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:25:36.618+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:25:36.637+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.265 seconds
+[2026-03-24T02:26:07.003+0000] {processor.py:186} INFO - Started process (PID=27248) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:26:07.004+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:26:07.006+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:26:07.005+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:26:08.186+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:26:08.198+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:26:08.198+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:26:08.209+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:26:08.208+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:26:08.226+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.229 seconds
+[2026-03-24T02:26:38.634+0000] {processor.py:186} INFO - Started process (PID=27322) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:26:38.635+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:26:38.637+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:26:38.636+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:26:39.851+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:26:39.865+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:26:39.864+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:26:39.874+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:26:39.874+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:26:39.892+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.265 seconds
+[2026-03-24T02:27:10.611+0000] {processor.py:186} INFO - Started process (PID=27475) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:27:10.612+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:27:10.614+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:27:10.613+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:27:11.908+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:27:11.922+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:27:11.921+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:27:11.931+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:27:11.931+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:27:11.948+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.344 seconds
+[2026-03-24T02:27:42.106+0000] {processor.py:186} INFO - Started process (PID=27549) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:27:42.107+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:27:42.108+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:27:42.108+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:27:43.364+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:27:43.377+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:27:43.376+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:27:43.387+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:27:43.387+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:27:43.404+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.305 seconds
+[2026-03-24T02:28:15.014+0000] {processor.py:186} INFO - Started process (PID=27636) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:28:15.015+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:28:15.016+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:28:15.016+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:28:16.334+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:28:16.347+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:28:16.347+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:28:16.356+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:28:16.356+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:28:16.373+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.366 seconds
+[2026-03-24T02:28:46.485+0000] {processor.py:186} INFO - Started process (PID=27793) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:28:46.485+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:28:46.487+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:28:46.487+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:28:47.731+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:28:47.744+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:28:47.743+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:28:47.753+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:28:47.753+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:28:47.771+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.293 seconds
+[2026-03-24T02:29:17.858+0000] {processor.py:186} INFO - Started process (PID=27879) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:29:17.861+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:29:17.864+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:29:17.864+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:29:19.122+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:29:19.138+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:29:19.138+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:29:19.152+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:29:19.152+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:29:19.171+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.323 seconds
+[2026-03-24T02:29:49.326+0000] {processor.py:186} INFO - Started process (PID=27953) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:29:49.327+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:29:49.329+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:29:49.329+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:29:50.584+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:29:50.602+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:29:50.600+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:29:50.614+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:29:50.614+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:29:50.631+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.314 seconds
+[2026-03-24T02:30:20.796+0000] {processor.py:186} INFO - Started process (PID=28093) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:30:20.799+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:30:20.800+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:30:20.800+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:30:22.122+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:30:22.135+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:30:22.135+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:30:22.144+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:30:22.144+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:30:22.161+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.375 seconds
+[2026-03-24T02:30:52.262+0000] {processor.py:186} INFO - Started process (PID=28175) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:30:52.263+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:30:52.265+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:30:52.264+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:30:53.541+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:30:53.554+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:30:53.553+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:30:53.563+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:30:53.563+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:30:53.580+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.327 seconds
+[2026-03-24T02:31:23.726+0000] {processor.py:186} INFO - Started process (PID=28261) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:31:23.727+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:31:23.729+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:31:23.728+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:31:24.956+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:31:24.969+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:31:24.969+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:31:24.978+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:31:24.978+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:31:24.995+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.276 seconds
+[2026-03-24T02:31:55.096+0000] {processor.py:186} INFO - Started process (PID=28386) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:31:55.097+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:31:55.099+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:31:55.098+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:31:56.381+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:31:56.393+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:31:56.393+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:31:56.407+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:31:56.407+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:31:56.429+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.340 seconds
+[2026-03-24T02:32:26.523+0000] {processor.py:186} INFO - Started process (PID=28478) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:32:26.523+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:32:26.525+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:32:26.524+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:32:27.736+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:32:27.749+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:32:27.749+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:32:27.759+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:32:27.759+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:32:27.776+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.260 seconds
+[2026-03-24T02:32:58.439+0000] {processor.py:186} INFO - Started process (PID=28560) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:32:58.439+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:32:58.441+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:32:58.441+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:32:59.602+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:32:59.614+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:32:59.614+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:32:59.625+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:32:59.625+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:32:59.642+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.210 seconds
+[2026-03-24T02:33:30.352+0000] {processor.py:186} INFO - Started process (PID=28648) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:33:30.353+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:33:30.355+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:33:30.354+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:33:31.524+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:33:31.538+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:33:31.537+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:33:31.547+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:33:31.547+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:33:31.565+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.219 seconds
+[2026-03-24T02:34:01.774+0000] {processor.py:186} INFO - Started process (PID=28771) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:34:01.778+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:34:01.781+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:34:01.781+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:34:03.005+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:34:03.018+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:34:03.018+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:34:03.028+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:34:03.027+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:34:03.045+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.279 seconds
+[2026-03-24T02:34:33.867+0000] {processor.py:186} INFO - Started process (PID=28871) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:34:33.868+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:34:33.870+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:34:33.869+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:34:35.041+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:34:35.054+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:34:35.054+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:34:35.063+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:34:35.063+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:34:35.080+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.220 seconds
+[2026-03-24T02:35:05.360+0000] {processor.py:186} INFO - Started process (PID=28955) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:35:05.361+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:35:05.363+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:35:05.363+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:35:06.544+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:35:06.556+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:35:06.556+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:35:06.565+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:35:06.565+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:35:06.583+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.230 seconds
+[2026-03-24T02:35:36.851+0000] {processor.py:186} INFO - Started process (PID=29032) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:35:36.851+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:35:36.853+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:35:36.853+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:35:38.024+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:35:38.037+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:35:38.037+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:35:38.047+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:35:38.047+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:35:38.064+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.220 seconds
+[2026-03-24T02:36:08.327+0000] {processor.py:186} INFO - Started process (PID=29180) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:36:08.328+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:36:08.330+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:36:08.329+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:36:09.508+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:36:09.520+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:36:09.520+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:36:09.530+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:36:09.530+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:36:09.547+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.227 seconds
+[2026-03-24T02:36:39.820+0000] {processor.py:186} INFO - Started process (PID=29198) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:36:39.821+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:36:39.823+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:36:39.822+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:36:40.991+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:36:41.004+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:36:41.004+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:36:41.014+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:36:41.013+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:36:41.031+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.217 seconds
+[2026-03-24T02:37:11.315+0000] {processor.py:186} INFO - Started process (PID=29301) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:37:11.315+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:37:11.317+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:37:11.316+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:37:12.491+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:37:12.505+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:37:12.505+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:37:12.514+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:37:12.514+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:37:12.531+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.223 seconds
+[2026-03-24T02:37:42.800+0000] {processor.py:186} INFO - Started process (PID=29313) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:37:42.801+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:37:42.802+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:37:42.802+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:37:43.964+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:37:43.977+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:37:43.976+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:37:43.986+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:37:43.986+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:37:44.003+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.210 seconds
+[2026-03-24T02:38:14.295+0000] {processor.py:186} INFO - Started process (PID=29354) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:38:14.296+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:38:14.297+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:38:14.297+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:38:15.476+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:38:15.488+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:38:15.488+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:38:15.498+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:38:15.498+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:38:15.516+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.228 seconds
+[2026-03-24T02:38:45.792+0000] {processor.py:186} INFO - Started process (PID=29367) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:38:45.793+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:38:45.795+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:38:45.794+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:38:46.971+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:38:46.984+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:38:46.984+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:38:46.995+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:38:46.995+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:38:47.013+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.228 seconds
+[2026-03-24T02:39:19.678+0000] {processor.py:186} INFO - Started process (PID=29454) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:39:19.680+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:39:19.681+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:39:19.681+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:39:20.861+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:39:20.873+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:39:20.873+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:39:20.883+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:39:20.883+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:39:20.901+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.229 seconds
+[2026-03-24T02:39:51.927+0000] {processor.py:186} INFO - Started process (PID=29466) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:39:51.928+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:39:51.930+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:39:51.929+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:39:53.095+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:39:53.108+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:39:53.108+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:39:53.117+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:39:53.117+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:39:53.134+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.214 seconds
+[2026-03-24T02:40:24.183+0000] {processor.py:186} INFO - Started process (PID=29545) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:40:24.184+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:40:24.185+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:40:24.185+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:40:25.350+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:40:25.364+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:40:25.364+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:40:25.373+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:40:25.373+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:40:25.390+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.214 seconds
+[2026-03-24T02:40:55.703+0000] {processor.py:186} INFO - Started process (PID=29557) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:40:55.704+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:40:55.706+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:40:55.705+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:40:56.896+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:40:56.909+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:40:56.909+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:40:56.919+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:40:56.918+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:40:56.936+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.240 seconds
+[2026-03-24T02:41:27.224+0000] {processor.py:186} INFO - Started process (PID=29587) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:41:27.225+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:41:27.226+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:41:27.226+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:41:28.417+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:41:28.430+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:41:28.429+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:41:28.439+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:41:28.439+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:41:28.457+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.240 seconds
+[2026-03-24T02:41:58.753+0000] {processor.py:186} INFO - Started process (PID=29647) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:41:58.753+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:41:58.755+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:41:58.755+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:41:59.932+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:41:59.945+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:41:59.944+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:41:59.955+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:41:59.955+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:41:59.972+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.226 seconds
+[2026-03-24T02:42:30.264+0000] {processor.py:186} INFO - Started process (PID=29679) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:42:30.266+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:42:30.267+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:42:30.267+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:42:31.430+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:42:31.442+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:42:31.442+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:42:31.453+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:42:31.452+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:42:31.470+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.212 seconds
+[2026-03-24T02:43:01.784+0000] {processor.py:186} INFO - Started process (PID=29703) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:43:01.785+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:43:01.789+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:43:01.789+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:43:02.964+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:43:02.978+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:43:02.978+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:43:02.988+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:43:02.987+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:43:03.005+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.227 seconds
+[2026-03-24T02:43:33.305+0000] {processor.py:186} INFO - Started process (PID=29723) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:43:33.306+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:43:33.308+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:43:33.307+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:43:34.466+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:43:34.480+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:43:34.480+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:43:34.489+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:43:34.489+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:43:34.506+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.207 seconds
+[2026-03-24T02:44:04.798+0000] {processor.py:186} INFO - Started process (PID=29796) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:44:04.800+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:44:04.801+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:44:04.801+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:44:05.962+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:44:05.974+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:44:05.974+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:44:05.984+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:44:05.983+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:44:06.001+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.209 seconds
+[2026-03-24T02:44:36.321+0000] {processor.py:186} INFO - Started process (PID=29816) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:44:36.322+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:44:36.323+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:44:36.323+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:44:37.494+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:44:37.507+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:44:37.506+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:44:37.516+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:44:37.516+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:44:37.535+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.221 seconds
+[2026-03-24T02:45:07.856+0000] {processor.py:186} INFO - Started process (PID=29917) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:45:07.856+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:45:07.858+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:45:07.857+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:45:09.067+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:45:09.080+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:45:09.079+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:45:09.090+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:45:09.090+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:45:09.108+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.259 seconds
+[2026-03-24T02:45:39.380+0000] {processor.py:186} INFO - Started process (PID=29929) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:45:39.381+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:45:39.382+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:45:39.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:45:40.550+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:45:40.563+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:45:40.562+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:45:40.573+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:45:40.573+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:45:40.590+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.218 seconds
+[2026-03-24T02:46:10.899+0000] {processor.py:186} INFO - Started process (PID=29959) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:46:10.901+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:46:10.902+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:46:10.902+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:46:12.101+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:46:12.115+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:46:12.115+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:46:12.125+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:46:12.124+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:46:12.142+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.249 seconds
+[2026-03-24T02:46:42.425+0000] {processor.py:186} INFO - Started process (PID=29971) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:46:42.426+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:46:42.428+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:46:42.427+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:46:43.650+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:46:43.664+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:46:43.663+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:46:43.674+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:46:43.673+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:46:43.692+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.274 seconds
+[2026-03-24T02:47:13.952+0000] {processor.py:186} INFO - Started process (PID=30050) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:47:13.953+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:47:13.954+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:47:13.954+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:47:15.140+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:47:15.153+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:47:15.152+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:47:15.162+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:47:15.162+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:47:15.179+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.235 seconds
+[2026-03-24T02:47:45.780+0000] {processor.py:186} INFO - Started process (PID=30062) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:47:45.780+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:47:45.782+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:47:45.781+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:47:46.940+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:47:46.953+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:47:46.953+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:47:46.962+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:47:46.962+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:47:46.979+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.206 seconds
+[2026-03-24T02:48:17.259+0000] {processor.py:186} INFO - Started process (PID=30095) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:48:17.260+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:48:17.262+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:48:17.261+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:48:18.449+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:48:18.462+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:48:18.462+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:48:18.471+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:48:18.471+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:48:18.490+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.238 seconds
+[2026-03-24T02:48:48.844+0000] {processor.py:186} INFO - Started process (PID=30108) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:48:48.845+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:48:48.846+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:48:48.846+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:48:50.047+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:48:50.060+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:48:50.059+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:48:50.070+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:48:50.070+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:48:50.088+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.251 seconds
+[2026-03-24T02:49:20.234+0000] {processor.py:186} INFO - Started process (PID=30189) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:49:20.235+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:49:20.236+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:49:20.236+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:49:21.437+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:49:21.451+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:49:21.450+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:49:21.461+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:49:21.461+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:49:21.479+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.251 seconds
+[2026-03-24T02:49:51.618+0000] {processor.py:186} INFO - Started process (PID=30202) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:49:51.619+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:49:51.620+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:49:51.620+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:49:52.780+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:49:52.793+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:49:52.793+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:49:52.802+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:49:52.802+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:49:52.820+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.210 seconds
+[2026-03-24T02:50:23.094+0000] {processor.py:186} INFO - Started process (PID=30294) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:50:23.094+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:50:23.096+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:50:23.096+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:50:24.256+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:50:24.268+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:50:24.268+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:50:24.277+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:50:24.277+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:50:24.295+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.208 seconds
+[2026-03-24T02:50:55.251+0000] {processor.py:186} INFO - Started process (PID=30306) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:50:55.252+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:50:55.253+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:50:55.253+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:50:56.423+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:50:56.436+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:50:56.435+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:50:56.445+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:50:56.445+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:50:56.464+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.220 seconds
+[2026-03-24T02:51:27.003+0000] {processor.py:186} INFO - Started process (PID=30336) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:51:27.004+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:51:27.005+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:51:27.005+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:51:28.179+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:51:28.192+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:51:28.192+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:51:28.202+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:51:28.201+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:51:28.220+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.223 seconds
+[2026-03-24T02:51:58.459+0000] {processor.py:186} INFO - Started process (PID=30396) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:51:58.461+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:51:58.462+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:51:58.462+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:51:59.627+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:51:59.640+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:51:59.639+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:51:59.650+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:51:59.650+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:51:59.667+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.215 seconds
+[2026-03-24T02:52:29.819+0000] {processor.py:186} INFO - Started process (PID=30426) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:52:29.820+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:52:29.821+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:52:29.821+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:52:30.982+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:52:30.995+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:52:30.994+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:52:31.004+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:52:31.004+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:52:31.022+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.210 seconds
+[2026-03-24T02:53:01.295+0000] {processor.py:186} INFO - Started process (PID=30460) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:53:01.295+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:53:01.297+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:53:01.296+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:53:02.495+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:53:02.509+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:53:02.509+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:53:02.518+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:53:02.518+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:53:02.534+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.247 seconds
+[2026-03-24T02:53:32.783+0000] {processor.py:186} INFO - Started process (PID=30492) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:53:32.784+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:53:32.785+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:53:32.785+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:53:33.945+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:53:33.958+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:53:33.957+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:53:33.967+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:53:33.967+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:53:33.984+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.209 seconds
+[2026-03-24T02:54:04.262+0000] {processor.py:186} INFO - Started process (PID=30565) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:54:04.263+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:54:04.264+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:54:04.264+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:54:05.429+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:54:05.442+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:54:05.442+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:54:05.451+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:54:05.451+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:54:05.469+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.214 seconds
+[2026-03-24T02:54:35.746+0000] {processor.py:186} INFO - Started process (PID=30657) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:54:35.747+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:54:35.749+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:54:35.748+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:54:36.925+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:54:36.937+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:54:36.937+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:54:36.947+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:54:36.946+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:54:36.965+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.226 seconds
+[2026-03-24T02:55:07.230+0000] {processor.py:186} INFO - Started process (PID=30744) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:55:07.231+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:55:07.232+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:55:07.232+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:55:08.484+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:55:08.496+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:55:08.496+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:55:08.509+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:55:08.508+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:55:08.529+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.306 seconds
+[2026-03-24T02:55:38.713+0000] {processor.py:186} INFO - Started process (PID=30818) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:55:38.714+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:55:38.715+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:55:38.715+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:55:39.931+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:55:39.945+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:55:39.943+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:55:39.954+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:55:39.954+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:55:39.971+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.265 seconds
+[2026-03-24T02:56:10.191+0000] {processor.py:186} INFO - Started process (PID=30961) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:56:10.192+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:56:10.193+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:56:10.193+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:56:11.373+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:56:11.387+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:56:11.387+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:56:11.396+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:56:11.396+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:56:11.414+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.230 seconds
+[2026-03-24T02:56:41.776+0000] {processor.py:186} INFO - Started process (PID=31035) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:56:41.777+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:56:41.778+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:56:41.778+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:56:42.963+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:56:42.975+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:56:42.975+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:56:42.984+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:56:42.984+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:56:43.002+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.232 seconds
+[2026-03-24T02:57:13.277+0000] {processor.py:186} INFO - Started process (PID=31121) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:57:13.279+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:57:13.280+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:57:13.280+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:57:14.457+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:57:14.469+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:57:14.469+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:57:14.478+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:57:14.478+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:57:14.496+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.226 seconds
+[2026-03-24T02:57:45.178+0000] {processor.py:186} INFO - Started process (PID=31201) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:57:45.180+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:57:45.181+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:57:45.181+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:57:46.368+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:57:46.380+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:57:46.380+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:57:46.390+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:57:46.389+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:57:46.407+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.236 seconds
+[2026-03-24T02:58:16.666+0000] {processor.py:186} INFO - Started process (PID=31339) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:58:16.667+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:58:16.669+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:58:16.668+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:58:17.845+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:58:17.858+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:58:17.857+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:58:17.868+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:58:17.868+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:58:17.884+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.226 seconds
+[2026-03-24T02:58:48.253+0000] {processor.py:186} INFO - Started process (PID=31414) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:58:48.255+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:58:48.256+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:58:48.256+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:58:49.414+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:58:49.428+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:58:49.427+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:58:49.437+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:58:49.437+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:58:49.454+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.207 seconds
+[2026-03-24T02:59:20.350+0000] {processor.py:186} INFO - Started process (PID=31618) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:59:20.351+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:59:20.353+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:59:20.352+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:59:21.662+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:59:21.680+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:59:21.679+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:59:21.694+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:59:21.694+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:59:21.725+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.382 seconds
+[2026-03-24T02:59:51.966+0000] {processor.py:186} INFO - Started process (PID=31738) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:59:51.967+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T02:59:51.969+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:59:51.969+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:59:53.146+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T02:59:53.159+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:59:53.158+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T02:59:53.168+0000] {logging_mixin.py:190} INFO - [2026-03-24T02:59:53.168+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T02:59:53.185+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.226 seconds
+[2026-03-24T03:00:23.558+0000] {processor.py:186} INFO - Started process (PID=31826) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:00:23.559+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:00:23.560+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:00:23.560+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:00:24.731+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:00:24.744+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:00:24.744+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:00:24.753+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:00:24.753+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:00:24.770+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.219 seconds
+[2026-03-24T03:00:55.143+0000] {processor.py:186} INFO - Started process (PID=31948) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:00:55.144+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:00:55.145+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:00:55.145+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:00:56.341+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:00:56.353+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:00:56.353+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:00:56.362+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:00:56.362+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:00:56.382+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.247 seconds
+[2026-03-24T03:01:26.732+0000] {processor.py:186} INFO - Started process (PID=32056) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:01:26.733+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:01:26.734+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:01:26.734+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:01:27.910+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:01:27.922+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:01:27.922+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:01:27.932+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:01:27.932+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:01:27.949+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.225 seconds
+[2026-03-24T03:01:58.542+0000] {processor.py:186} INFO - Started process (PID=32154) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:01:58.543+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:01:58.545+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:01:58.545+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:01:59.704+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:01:59.718+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:01:59.716+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:01:59.727+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:01:59.727+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:01:59.743+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.208 seconds
+[2026-03-24T03:02:30.027+0000] {processor.py:186} INFO - Started process (PID=32291) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:02:30.028+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:02:30.029+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:02:30.029+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:02:31.215+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:02:31.228+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:02:31.228+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:02:31.237+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:02:31.237+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:02:31.254+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.234 seconds
+[2026-03-24T03:03:01.718+0000] {processor.py:186} INFO - Started process (PID=32371) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:03:01.719+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:03:01.721+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:03:01.720+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:03:02.910+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:03:02.923+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:03:02.922+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:03:02.932+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:03:02.932+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:03:02.949+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.238 seconds
+[2026-03-24T03:03:33.208+0000] {processor.py:186} INFO - Started process (PID=32461) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:03:33.209+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:03:33.210+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:03:33.210+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:03:34.372+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:03:34.384+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:03:34.384+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:03:34.393+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:03:34.393+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:03:34.412+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.211 seconds
+[2026-03-24T03:04:04.794+0000] {processor.py:186} INFO - Started process (PID=32596) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:04:04.796+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:04:04.797+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:04:04.796+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:04:05.954+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:04:05.966+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:04:05.966+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:04:05.975+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:04:05.975+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:04:05.994+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.206 seconds
+[2026-03-24T03:04:36.283+0000] {processor.py:186} INFO - Started process (PID=32671) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:04:36.284+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:04:36.286+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:04:36.285+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:04:37.472+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:04:37.484+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:04:37.484+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:04:37.494+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:04:37.494+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:04:37.511+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.235 seconds
+[2026-03-24T03:05:07.866+0000] {processor.py:186} INFO - Started process (PID=32765) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:05:07.867+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:05:07.869+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:05:07.868+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:05:09.053+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:05:09.067+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:05:09.066+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:05:09.076+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:05:09.076+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:05:09.093+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.234 seconds
+[2026-03-24T03:05:39.258+0000] {processor.py:186} INFO - Started process (PID=32856) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:05:39.258+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:05:39.260+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:05:39.259+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:05:40.416+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:05:40.430+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:05:40.429+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:05:40.439+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:05:40.439+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:05:40.456+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.205 seconds
+[2026-03-24T03:06:10.716+0000] {processor.py:186} INFO - Started process (PID=33022) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:06:10.717+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:06:10.719+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:06:10.718+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:06:11.936+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:06:11.950+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:06:11.950+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:06:11.959+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:06:11.959+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:06:11.976+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.267 seconds
+[2026-03-24T03:06:42.241+0000] {processor.py:186} INFO - Started process (PID=33102) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:06:42.241+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:06:42.243+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:06:42.243+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:06:43.462+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:06:43.475+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:06:43.475+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:06:43.485+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:06:43.485+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:06:43.502+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.269 seconds
+[2026-03-24T03:07:13.765+0000] {processor.py:186} INFO - Started process (PID=33146) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:07:13.766+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:07:13.768+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:07:13.767+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:07:14.974+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:07:14.987+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:07:14.986+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:07:14.996+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:07:14.996+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:07:15.013+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.255 seconds
+[2026-03-24T03:07:45.287+0000] {processor.py:186} INFO - Started process (PID=33159) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:07:45.288+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:07:45.289+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:07:45.289+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:07:46.449+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:07:46.462+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:07:46.462+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:07:46.472+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:07:46.472+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:07:46.489+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.209 seconds
+[2026-03-24T03:08:16.806+0000] {processor.py:186} INFO - Started process (PID=33242) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:08:16.806+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:08:16.808+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:08:16.807+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:08:18.012+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:08:18.025+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:08:18.025+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:08:18.036+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:08:18.036+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:08:18.055+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.256 seconds
+[2026-03-24T03:08:48.326+0000] {processor.py:186} INFO - Started process (PID=33323) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:08:48.327+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:08:48.329+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:08:48.328+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:08:49.508+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:08:49.521+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:08:49.521+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:08:49.531+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:08:49.531+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:08:49.548+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.229 seconds
+[2026-03-24T03:09:19.846+0000] {processor.py:186} INFO - Started process (PID=33488) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:09:19.847+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:09:19.849+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:09:19.848+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:09:21.051+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:09:21.065+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:09:21.065+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:09:21.074+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:09:21.074+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:09:21.091+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.251 seconds
+[2026-03-24T03:09:51.368+0000] {processor.py:186} INFO - Started process (PID=33507) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:09:51.369+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:09:51.370+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:09:51.370+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:09:52.532+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:09:52.545+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:09:52.544+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:09:52.554+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:09:52.554+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:09:52.571+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.210 seconds
+[2026-03-24T03:10:22.856+0000] {processor.py:186} INFO - Started process (PID=33613) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:10:22.857+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:10:22.858+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:10:22.858+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:10:24.055+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:10:24.067+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:10:24.067+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:10:24.076+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:10:24.076+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:10:24.094+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.245 seconds
+[2026-03-24T03:10:54.386+0000] {processor.py:186} INFO - Started process (PID=33710) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:10:54.387+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:10:54.388+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:10:54.388+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:10:55.556+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:10:55.569+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:10:55.568+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:10:55.579+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:10:55.579+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:10:55.595+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.216 seconds
+[2026-03-24T03:11:25.906+0000] {processor.py:186} INFO - Started process (PID=33807) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:11:25.907+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:11:25.909+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:11:25.908+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:11:27.088+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:11:27.101+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:11:27.100+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:11:27.111+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:11:27.111+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:11:27.128+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.229 seconds
+[2026-03-24T03:11:57.435+0000] {processor.py:186} INFO - Started process (PID=33935) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:11:57.436+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:11:57.438+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:11:57.437+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:11:58.606+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:11:58.619+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:11:58.619+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:11:58.628+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:11:58.628+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:11:58.645+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.217 seconds
+[2026-03-24T03:12:28.955+0000] {processor.py:186} INFO - Started process (PID=34033) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:12:28.956+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:12:28.957+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:12:28.957+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:12:30.205+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:12:30.218+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:12:30.217+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:12:30.227+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:12:30.227+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:12:30.244+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.296 seconds
+[2026-03-24T03:13:00.487+0000] {processor.py:186} INFO - Started process (PID=34119) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:13:00.489+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:13:00.492+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:13:00.491+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:13:01.689+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:13:01.702+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:13:01.702+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:13:01.711+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:13:01.711+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:13:01.728+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.248 seconds
+[2026-03-24T03:13:32.008+0000] {processor.py:186} INFO - Started process (PID=34213) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:13:32.009+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:13:32.010+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:13:32.010+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:13:33.185+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:13:33.198+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:13:33.198+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:13:33.207+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:13:33.207+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:13:33.225+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.224 seconds
+[2026-03-24T03:14:03.528+0000] {processor.py:186} INFO - Started process (PID=34312) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:14:03.529+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:14:03.530+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:14:03.529+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:14:04.711+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:14:04.724+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:14:04.724+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:14:04.735+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:14:04.735+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:14:04.752+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.231 seconds
+[2026-03-24T03:14:35.050+0000] {processor.py:186} INFO - Started process (PID=34444) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:14:35.051+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:14:35.053+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:14:35.052+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:14:36.253+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:14:36.265+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:14:36.265+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:14:36.276+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:14:36.275+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:14:36.296+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.253 seconds
+[2026-03-24T03:15:06.577+0000] {processor.py:186} INFO - Started process (PID=34556) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:15:06.578+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:15:06.580+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:15:06.579+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:15:07.746+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:15:07.760+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:15:07.759+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:15:07.769+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:15:07.769+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:15:07.786+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.215 seconds
+[2026-03-24T03:15:38.098+0000] {processor.py:186} INFO - Started process (PID=34643) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:15:38.099+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:15:38.101+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:15:38.100+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:15:39.285+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:15:39.299+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:15:39.299+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:15:39.308+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:15:39.308+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:15:39.325+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.234 seconds
+[2026-03-24T03:16:09.619+0000] {processor.py:186} INFO - Started process (PID=34786) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:16:09.620+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:16:09.621+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:16:09.621+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:16:10.785+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:16:10.798+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:16:10.798+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:16:10.807+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:16:10.807+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:16:10.824+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.212 seconds
+[2026-03-24T03:16:41.141+0000] {processor.py:186} INFO - Started process (PID=34889) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:16:41.142+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:16:41.144+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:16:41.143+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:16:42.377+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:16:42.390+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:16:42.390+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:16:42.400+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:16:42.399+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:16:42.417+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.282 seconds
+[2026-03-24T03:17:12.661+0000] {processor.py:186} INFO - Started process (PID=34988) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:17:12.662+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:17:12.663+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:17:12.663+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:17:13.853+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:17:13.866+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:17:13.865+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:17:13.876+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:17:13.876+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:17:13.893+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.239 seconds
+[2026-03-24T03:17:44.182+0000] {processor.py:186} INFO - Started process (PID=35030) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:17:44.183+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:17:44.185+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:17:44.184+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:17:45.375+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:17:45.387+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:17:45.387+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:17:45.397+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:17:45.397+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:17:45.414+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.239 seconds
+[2026-03-24T03:18:15.703+0000] {processor.py:186} INFO - Started process (PID=35109) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:18:15.703+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:18:15.704+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:18:15.704+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:18:16.888+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:18:16.903+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:18:16.903+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:18:16.913+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:18:16.912+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:18:16.930+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.234 seconds
+[2026-03-24T03:18:47.223+0000] {processor.py:186} INFO - Started process (PID=35121) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:18:47.224+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:18:47.225+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:18:47.225+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:18:48.385+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:18:48.399+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:18:48.399+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:18:48.408+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:18:48.408+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:18:48.425+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.209 seconds
+[2026-03-24T03:19:18.746+0000] {processor.py:186} INFO - Started process (PID=35158) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:19:18.747+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:19:18.748+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:19:18.748+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:19:19.935+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:19:19.948+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:19:19.947+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:19:19.957+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:19:19.957+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:19:19.974+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.235 seconds
+[2026-03-24T03:19:50.266+0000] {processor.py:186} INFO - Started process (PID=35170) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:19:50.268+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:19:50.269+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:19:50.269+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:19:51.440+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:19:51.453+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:19:51.453+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:19:51.462+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:19:51.462+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:19:51.481+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.221 seconds
+[2026-03-24T03:20:21.787+0000] {processor.py:186} INFO - Started process (PID=35251) to work on /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:20:21.788+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py for tasks to queue
+[2026-03-24T03:20:21.790+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:20:21.789+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:20:22.961+0000] {processor.py:925} INFO - DAG(s) 'generate_data_only' retrieved from /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py
+[2026-03-24T03:20:22.974+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:20:22.974+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-24T03:20:22.983+0000] {logging_mixin.py:190} INFO - [2026-03-24T03:20:22.983+0000] {dag.py:4180} INFO - Setting next_dagrun for generate_data_only to None, run_after=None
+[2026-03-24T03:20:23.001+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/generate_data_dag.py took 1.221 seconds

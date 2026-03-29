@@ -1,0 +1,23 @@
+[2026-03-24T03:06:00.409+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-03-24T03:06:00.418+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ml_training_pipeline_v2.promote_model manual__2026-03-24T03:05:49.421452+00:00 [queued]>
+[2026-03-24T03:06:00.423+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ml_training_pipeline_v2.promote_model manual__2026-03-24T03:05:49.421452+00:00 [queued]>
+[2026-03-24T03:06:00.423+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 2
+[2026-03-24T03:06:00.436+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): promote_model> on 2026-03-24 03:05:49.421452+00:00
+[2026-03-24T03:06:00.442+0000] {standard_task_runner.py:72} INFO - Started process 32977 to run task
+[2026-03-24T03:06:00.446+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'ml_training_pipeline_v2', 'promote_model', 'manual__2026-03-24T03:05:49.421452+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/ml_training_pipeline_v2.py', '--cfg-path', '/tmp/tmpfs2edxze']
+[2026-03-24T03:06:00.447+0000] {standard_task_runner.py:105} INFO - Job 6: Subtask promote_model
+[2026-03-24T03:06:00.479+0000] {task_command.py:467} INFO - Running <TaskInstance: ml_training_pipeline_v2.promote_model manual__2026-03-24T03:05:49.421452+00:00 [running]> on host ip-172-31-24-131.ec2.internal
+[2026-03-24T03:06:00.529+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='ml_training_pipeline_v2' AIRFLOW_CTX_TASK_ID='promote_model' AIRFLOW_CTX_EXECUTION_DATE='2026-03-24T03:05:49.421452+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-24T03:05:49.421452+00:00'
+[2026-03-24T03:06:00.529+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-03-24T03:06:00.547+0000] {logging_mixin.py:190} INFO - Accuracy: 0.9561 | Threshold: 0.95
+[2026-03-24T03:06:00.559+0000] {credentials.py:1278} INFO - Found credentials in shared credentials file: ~/.aws/credentials
+[2026-03-24T03:06:00.886+0000] {logging_mixin.py:190} INFO - Uploaded /home/ec2-user/environment/lab4_model_training/models/breast_cancer_model.pkl -> s3://mlops-2026-spring/models/20260324_030549/breast_cancer_model.pkl
+[2026-03-24T03:06:00.915+0000] {logging_mixin.py:190} INFO - Uploaded /home/ec2-user/environment/lab4_model_training/models/metrics.json -> s3://mlops-2026-spring/models/20260324_030549/metrics.json
+[2026-03-24T03:06:00.944+0000] {logging_mixin.py:190} INFO - Uploaded /home/ec2-user/environment/lab4_model_training/models/metadata.json -> s3://mlops-2026-spring/models/20260324_030549/metadata.json
+[2026-03-24T03:06:00.945+0000] {logging_mixin.py:190} INFO - Model 20260324_030549 promoted successfully!
+[2026-03-24T03:06:00.946+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-03-24T03:06:00.951+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-03-24T03:06:00.951+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=ml_training_pipeline_v2, task_id=promote_model, run_id=manual__2026-03-24T03:05:49.421452+00:00, execution_date=20260324T030549, start_date=20260324T030600, end_date=20260324T030600
+[2026-03-24T03:06:00.970+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-03-24T03:06:00.983+0000] {taskinstance.py:3900} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-24T03:06:00.983+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

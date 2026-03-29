@@ -1,0 +1,252 @@
+[2026-03-25T15:01:08.380+0000] {processor.py:186} INFO - Started process (PID=3039) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:01:08.380+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:01:08.382+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:01:08.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:01:11.389+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:01:11.409+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:01:11.408+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:01:11.422+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:01:11.422+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:01:11.444+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 3.071 seconds
+[2026-03-25T15:01:41.585+0000] {processor.py:186} INFO - Started process (PID=3233) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:01:41.587+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:01:41.588+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:01:41.588+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:01:42.901+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:01:42.916+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:01:42.916+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:01:42.925+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:01:42.925+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:01:42.943+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.364 seconds
+[2026-03-25T15:02:13.755+0000] {processor.py:186} INFO - Started process (PID=3360) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:02:13.757+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:02:13.758+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:02:13.758+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:02:15.097+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:02:15.112+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:02:15.112+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:02:15.122+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:02:15.122+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:02:15.139+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.390 seconds
+[2026-03-25T15:02:45.756+0000] {processor.py:186} INFO - Started process (PID=3463) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:02:45.757+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:02:45.759+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:02:45.759+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:02:47.060+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:02:47.074+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:02:47.074+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:02:47.084+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:02:47.084+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:02:47.102+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.353 seconds
+[2026-03-25T15:03:17.887+0000] {processor.py:186} INFO - Started process (PID=3540) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:03:17.888+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:03:17.889+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:03:17.889+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:03:19.192+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:03:19.206+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:03:19.205+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:03:19.215+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:03:19.215+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:03:19.234+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.354 seconds
+[2026-03-25T15:03:49.515+0000] {processor.py:186} INFO - Started process (PID=3653) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:03:49.517+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:03:49.518+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:03:49.518+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:03:50.861+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:03:50.875+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:03:50.875+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:03:50.885+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:03:50.884+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:03:50.903+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.394 seconds
+[2026-03-25T15:04:21.164+0000] {processor.py:186} INFO - Started process (PID=3737) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:04:21.165+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:04:21.167+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:04:21.166+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:04:22.483+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:04:22.497+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:04:22.497+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:04:22.508+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:04:22.508+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:04:22.525+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.368 seconds
+[2026-03-25T15:04:52.794+0000] {processor.py:186} INFO - Started process (PID=3804) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:04:52.794+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:04:52.796+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:04:52.796+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:04:54.094+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:04:54.107+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:04:54.107+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:04:54.118+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:04:54.118+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:04:54.134+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.347 seconds
+[2026-03-25T15:05:24.299+0000] {processor.py:186} INFO - Started process (PID=3930) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:05:24.300+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:05:24.302+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:05:24.301+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:05:25.610+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:05:25.624+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:05:25.624+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:05:25.634+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:05:25.634+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:05:25.651+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.358 seconds
+[2026-03-25T15:05:55.803+0000] {processor.py:186} INFO - Started process (PID=3995) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:05:55.804+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:05:55.806+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:05:55.806+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:05:57.171+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:05:57.185+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:05:57.184+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:05:57.194+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:05:57.194+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:05:57.212+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.415 seconds
+[2026-03-25T15:06:27.409+0000] {processor.py:186} INFO - Started process (PID=4080) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:06:27.409+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:06:27.411+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:06:27.411+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:06:28.709+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:06:28.723+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:06:28.723+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:06:28.733+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:06:28.733+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:06:28.750+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.348 seconds
+[2026-03-25T15:06:58.887+0000] {processor.py:186} INFO - Started process (PID=4126) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:06:58.888+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:06:58.890+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:06:58.889+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:07:00.204+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:07:00.218+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:07:00.218+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:07:00.228+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:07:00.227+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:07:00.247+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.367 seconds
+[2026-03-25T15:07:30.361+0000] {processor.py:186} INFO - Started process (PID=4196) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:07:30.362+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:07:30.364+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:07:30.364+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:07:31.673+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:07:31.688+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:07:31.687+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:07:31.699+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:07:31.699+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:07:31.720+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.365 seconds
+[2026-03-25T15:08:01.836+0000] {processor.py:186} INFO - Started process (PID=4214) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:08:01.837+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:08:01.838+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:08:01.838+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:08:03.141+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:08:03.156+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:08:03.156+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:08:03.167+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:08:03.167+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:08:03.184+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.355 seconds
+[2026-03-25T15:08:33.311+0000] {processor.py:186} INFO - Started process (PID=4229) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:08:33.312+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:08:33.314+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:08:33.314+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:08:34.616+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:08:34.630+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:08:34.630+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:08:34.640+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:08:34.640+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:08:34.657+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.353 seconds
+[2026-03-25T15:09:04.789+0000] {processor.py:186} INFO - Started process (PID=4332) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:09:04.791+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:09:04.792+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:09:04.792+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:09:06.096+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:09:06.109+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:09:06.109+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:09:06.118+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:09:06.118+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:09:06.133+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.351 seconds
+[2026-03-25T15:09:36.262+0000] {processor.py:186} INFO - Started process (PID=4336) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:09:36.263+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:09:36.264+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:09:36.264+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:09:37.565+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:09:37.578+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:09:37.577+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:09:37.587+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:09:37.587+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:09:37.603+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.347 seconds
+[2026-03-25T15:10:07.736+0000] {processor.py:186} INFO - Started process (PID=4348) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:10:07.737+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:10:07.738+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:10:07.738+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:10:09.055+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:10:09.069+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:10:09.068+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:10:09.077+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:10:09.077+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:10:09.094+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.365 seconds
+[2026-03-25T15:10:39.212+0000] {processor.py:186} INFO - Started process (PID=4400) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:10:39.213+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:10:39.214+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:10:39.214+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:10:40.533+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:10:40.546+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:10:40.546+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:10:40.557+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:10:40.556+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:10:40.572+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.367 seconds
+[2026-03-25T15:11:10.685+0000] {processor.py:186} INFO - Started process (PID=4412) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:11:10.686+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:11:10.687+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:11:10.687+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:11:11.983+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:11:11.996+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:11:11.996+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:11:12.006+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:11:12.006+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:11:12.021+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.343 seconds
+[2026-03-25T15:11:42.158+0000] {processor.py:186} INFO - Started process (PID=4415) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:11:42.159+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:11:42.160+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:11:42.160+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:11:43.455+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:11:43.469+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:11:43.469+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:11:43.478+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:11:43.478+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:11:43.493+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.342 seconds
+[2026-03-25T15:12:13.631+0000] {processor.py:186} INFO - Started process (PID=4429) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:12:13.633+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:12:13.634+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:12:13.634+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:12:14.933+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:12:14.947+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:12:14.947+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:12:14.956+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:12:14.956+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:12:14.971+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.347 seconds
+[2026-03-25T15:12:45.104+0000] {processor.py:186} INFO - Started process (PID=4482) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:12:45.105+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:12:45.106+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:12:45.106+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:12:46.419+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:12:46.433+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:12:46.432+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:12:46.442+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:12:46.442+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:12:46.458+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.361 seconds
+[2026-03-25T15:13:16.579+0000] {processor.py:186} INFO - Started process (PID=4497) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:13:16.580+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:13:16.581+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:13:16.581+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:13:17.898+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:13:17.911+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:13:17.911+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:13:17.920+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:13:17.920+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:13:17.936+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.363 seconds
+[2026-03-25T15:13:48.055+0000] {processor.py:186} INFO - Started process (PID=4500) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:13:48.055+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:13:48.056+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:13:48.056+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:13:49.351+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:13:49.365+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:13:49.364+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:13:49.375+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:13:49.375+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:13:49.390+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.342 seconds
+[2026-03-25T15:14:19.528+0000] {processor.py:186} INFO - Started process (PID=4513) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:14:19.529+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:14:19.530+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:14:19.530+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:14:20.829+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:14:20.842+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:14:20.842+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:14:20.852+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:14:20.852+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:14:20.867+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.346 seconds
+[2026-03-25T15:14:51.000+0000] {processor.py:186} INFO - Started process (PID=4564) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:14:51.001+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:14:51.003+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:14:51.002+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:14:52.295+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:14:52.309+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:14:52.308+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:14:52.318+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:14:52.318+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:14:52.333+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.339 seconds
+[2026-03-25T15:15:22.473+0000] {processor.py:186} INFO - Started process (PID=4576) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:15:22.474+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:15:22.475+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:15:22.475+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:15:23.772+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:15:23.787+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:15:23.786+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:15:23.796+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:15:23.796+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:15:23.811+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.345 seconds
+[2026-03-25T15:15:53.946+0000] {processor.py:186} INFO - Started process (PID=4579) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:15:53.947+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:15:53.948+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:15:53.947+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:15:55.256+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:15:55.269+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:15:55.269+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:15:55.278+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:15:55.278+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:15:55.295+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.356 seconds
+[2026-03-25T15:16:25.414+0000] {processor.py:186} INFO - Started process (PID=4640) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:16:25.415+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:16:25.416+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:16:25.416+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:16:26.713+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:16:26.727+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:16:26.726+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:16:26.736+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:16:26.736+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:16:26.752+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.344 seconds
+[2026-03-25T15:16:56.888+0000] {processor.py:186} INFO - Started process (PID=4643) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:16:56.889+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:16:56.890+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:16:56.890+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:16:58.197+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:16:58.210+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:16:58.210+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:16:58.220+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:16:58.220+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:16:58.235+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.354 seconds
+[2026-03-25T15:17:28.363+0000] {processor.py:186} INFO - Started process (PID=4656) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:17:28.364+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:17:28.365+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:17:28.365+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:17:29.676+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:17:29.689+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:17:29.689+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:17:29.700+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:17:29.699+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:17:29.715+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.359 seconds
+[2026-03-25T15:17:59.836+0000] {processor.py:186} INFO - Started process (PID=4662) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:17:59.837+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:17:59.838+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:17:59.838+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:18:01.134+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:18:01.149+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:18:01.148+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:18:01.158+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:18:01.158+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:18:01.174+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.345 seconds
+[2026-03-25T15:18:31.310+0000] {processor.py:186} INFO - Started process (PID=4724) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:18:31.312+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:18:31.313+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:18:31.312+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:18:32.612+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:18:32.626+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:18:32.626+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:18:32.636+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:18:32.635+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:18:32.652+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.348 seconds
+[2026-03-25T15:19:02.784+0000] {processor.py:186} INFO - Started process (PID=4736) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:19:02.785+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:19:02.786+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:19:02.786+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:19:04.105+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:19:04.118+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:19:04.118+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:19:04.127+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:19:04.127+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:19:04.142+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.366 seconds
+[2026-03-25T15:19:34.262+0000] {processor.py:186} INFO - Started process (PID=4739) to work on /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:19:34.263+0000] {processor.py:914} INFO - Processing file /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py for tasks to queue
+[2026-03-25T15:19:34.264+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:19:34.264+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:19:35.556+0000] {processor.py:925} INFO - DAG(s) 'ml_training_pipeline_v2' retrieved from /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py
+[2026-03-25T15:19:35.570+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:19:35.569+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-25T15:19:35.578+0000] {logging_mixin.py:190} INFO - [2026-03-25T15:19:35.578+0000] {dag.py:4180} INFO - Setting next_dagrun for ml_training_pipeline_v2 to None, run_after=None
+[2026-03-25T15:19:35.594+0000] {processor.py:208} INFO - Processing /home/ec2-user/environment/lab4_model_training/dags/ml_training_pipeline_v2.py took 1.339 seconds

@@ -37,6 +37,16 @@ fi
 # Initialize Airflow metadata DB locally
 airflow db init
 
+# Create admin user for web UI login
+airflow users create \
+    --username admin \
+    --firstname Admin \
+    --lastname User \
+    --role Admin \
+    --email admin@example.com \
+    --password MySecurePassword123
+
+
 echo
 echo "Airflow lab environment is set up locally."
 echo "Nothing was written to ~/.bashrc, ~/.zshrc, or ~/.profile."
